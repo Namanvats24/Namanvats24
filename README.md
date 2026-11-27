@@ -32,29 +32,26 @@
 </div>
 
 <table align="center" width="100%">
-  <tr>
-    <td width="65%" valign="top">
-
-**Computer Science undergraduate** at **VIT Bhopal** (B.Tech CSE, 2023 – 2027) 📍 Bhopal, Madhya Pradesh, India
-
-- 🔭 Currently building an **AI Resume/JD Matcher with RAG Chat**
-- 🌱 Currently learning **NLP & Generative AI** (LangChain, HuggingFace, vector databases)
-- 🧠 Experienced with **ANN, RNN & LSTM** models using TensorFlow/Keras
-- 🌐 Web dev background, with an internship at **Findi Group**
-- 👥 Enjoy **leading teams and campus initiatives**
-- 👯 Open to collaborating on **ML / AI projects**
-- 💬 Ask me about **neural networks, sentiment analysis, RAG & Streamlit apps**
-- ⚡ Fun fact: **Rank: beginner. Goal: legend.**
-
-> *"Not the strongest yet. Key word: yet."* ⚡
-
-    </td>
-    <td width="35%" align="center" valign="middle">
-
-<img src="https://avatars.githubusercontent.com/u/175889418?v=4" alt="Naman Vats" width="100%" style="border-radius: 16px;" />
-
-    </td>
-  </tr>
+<tr>
+<td width="65%" valign="top">
+<b>Computer Science undergraduate</b> at <b>VIT Bhopal</b> (B.Tech CSE, 2023 – 2027)<br>
+📍 Bhopal, Madhya Pradesh, India
+<ul>
+<li>🔭 Currently building an <b>AI Resume/JD Matcher with RAG Chat</b></li>
+<li>🌱 Currently learning <b>NLP &amp; Generative AI</b> (LangChain, HuggingFace, vector databases)</li>
+<li>🧠 Experienced with <b>ANN, RNN &amp; LSTM</b> models using TensorFlow/Keras</li>
+<li>🌐 Web dev background, with an internship at <b>Findi Group</b></li>
+<li>👥 Enjoy <b>leading teams and campus initiatives</b></li>
+<li>👯 Open to collaborating on <b>ML / AI projects</b></li>
+<li>💬 Ask me about <b>neural networks, sentiment analysis, RAG &amp; Streamlit apps</b></li>
+<li>⚡ Fun fact: <b>Rank: beginner. Goal: legend.</b></li>
+</ul>
+<i>"Not the strongest yet. Key word: yet."</i> ⚡
+</td>
+<td width="35%" align="center" valign="middle">
+<img src="https://avatars.githubusercontent.com/u/175889418?v=4" alt="Naman Vats" width="100%" />
+</td>
+</tr>
 </table>
 
 <br>
@@ -68,18 +65,18 @@
 ## 🚀 Featured Projects
 
 <table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/Namanvats24/CUSTOMER-CHURN-PREDICTION">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Namanvats24&repo=CUSTOMER-CHURN-PREDICTION&theme=dracula&hide_border=true" alt="Customer Churn Prediction" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/Namanvats24/IMDB-Movie-Review-Sentiment-Analysis-Simple-RNN-">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Namanvats24&repo=IMDB-Movie-Review-Sentiment-Analysis-Simple-RNN-&theme=dracula&hide_border=true" alt="IMDB Sentiment Analysis" />
-      </a>
-    </td>
-  </tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/Namanvats24/CUSTOMER-CHURN-PREDICTION">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Namanvats24&repo=CUSTOMER-CHURN-PREDICTION&theme=dracula&hide_border=true" alt="Customer Churn Prediction" />
+</a>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/Namanvats24/IMDB-Movie-Review-Sentiment-Analysis-Simple-RNN-">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Namanvats24&repo=IMDB-Movie-Review-Sentiment-Analysis-Simple-RNN-&theme=dracula&hide_border=true" alt="IMDB Sentiment Analysis" />
+</a>
+</td>
+</tr>
 </table>
 
 <br>
@@ -131,30 +128,27 @@
 </div>
 
 <table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-
-### 💻 Experience
-**Web Development Intern**, Findi Group
-*Aug 2025 – Oct 2025 · Remote*
-
-- Built and deployed a responsive web app (HTML, CSS, JS)
-- Implemented login/registration with client-side validation
-- Deployed on Netlify using Git/GitHub
-
-    </td>
-    <td width="50%" valign="top">
-
-### 🎓 Education
-**B.Tech in Computer Science & Engineering**
-Vellore Institute of Technology, Bhopal
-*2023 – 2027*
-
-**Class XII & X (CBSE)**
+<tr>
+<td width="50%" valign="top">
+<h3>💻 Experience</h3>
+<b>Web Development Intern</b>, Findi Group<br>
+<i>Aug 2025 – Oct 2025 · Remote</i>
+<ul>
+<li>Built and deployed a responsive web app (HTML, CSS, JS)</li>
+<li>Implemented login/registration with client-side validation</li>
+<li>Deployed on Netlify using Git/GitHub</li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3>🎓 Education</h3>
+<b>B.Tech in Computer Science &amp; Engineering</b><br>
+Vellore Institute of Technology, Bhopal<br>
+<i>2023 – 2027</i>
+<br><br>
+<b>Class XII &amp; X (CBSE)</b><br>
 M.L. Khanna D.A.V. Public School, New Delhi
-
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <br>
