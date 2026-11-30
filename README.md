@@ -165,23 +165,12 @@ M.L. Khanna D.A.V. Public School, New Delhi
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Namanvats24&bg_color=282a36&color=bd93f9&line=ff79c6&point=f8f8f2&area=true&area_color=bd93f9&hide_border=true&title_color=ff79c6" alt="Contribution Activity Graph" width="95%" />
+<img src="https://ghchart.rshah.org/bd93f9/Namanvats24" alt="Contribution calendar" width="95%" />
 
-</div>
-
-<br>
-<div align="center">
+<br><br>
 
 <img src="https://github-readme-stats.vercel.app/api?username=Namanvats24&show_icons=true&theme=dracula&hide_border=true&count_private=true" height="170" alt="Stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Namanvats24&layout=compact&theme=dracula&hide_border=true" height="170" alt="Top Languages" />
-
-<br><br>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Namanvats24&theme=dracula&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies" />
-
-<br><br>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="Quote of the day" />
 
 </div>
 
