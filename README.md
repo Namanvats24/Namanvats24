@@ -81,11 +81,11 @@
 
 <br>
 
-| Project | What it does | Tech |
-|:--|:--|:--|
-| 🤖 **AI Resume/JD Matcher with RAG Chat** *(in progress)* | Compares a resume with a job description, gives a semantic match score, missing keywords and improvement suggestions | Python, LangChain, HuggingFace, Chroma, Streamlit |
-| 🏦 **Customer Churn Prediction** | ANN that predicts whether a bank customer is likely to leave, with an interactive web app | Python, TensorFlow/Keras, Scikit-learn |
-| 🎬 **IMDB Sentiment Analysis** | Simple RNN that classifies movie reviews as positive or negative, with a Streamlit app | Python, TensorFlow/Keras, RNN, Streamlit |
+| Project | What it does | Tech | Links |
+|:--|:--|:--|:--|
+| 🤖 **AI Resume/JD Matcher with RAG Chat** *(in progress)* | Compares a resume with a job description, gives a semantic match score, missing keywords and improvement suggestions | Python, LangChain, HuggingFace, Chroma, Streamlit | Coming soon |
+| 🏦 **Customer Churn Prediction** | ANN that predicts whether a bank customer is likely to leave, with an interactive web app | Python, TensorFlow/Keras, Scikit-learn | [Live app](https://customer-churn-prediction-wure3pg8uyjuabwsoebxx7.streamlit.app/) · [Code](https://github.com/Namanvats24/CUSTOMER-CHURN-PREDICTION) |
+| 🎬 **IMDB Sentiment Analysis** | Sentiment analysis of IMDB movie reviews using a Simple RNN, deployed as a Streamlit web app | Python, TensorFlow/Keras, RNN, Streamlit | [Live app](https://imdb-movie-review-sentiment-analysis-simple-rn.streamlit.app/) · [Code](https://github.com/Namanvats24/IMDB-Movie-Review-Sentiment-Analysis-Simple-RNN-) |
 
 </div>
 
@@ -205,18 +205,3 @@ M.L. Khanna D.A.V. Public School, New Delhi
   <img src="https://img.shields.io/badge/Email-ff79c6?style=for-the-badge&logo=gmail&logoColor=282a36" alt="Email" />
 </a>
 <a href="https://github.com/Namanvats24">
-  <img src="https://img.shields.io/badge/GitHub-8be9fd?style=for-the-badge&logo=github&logoColor=282a36" alt="GitHub" />
-</a>
-
-<br><br>
-
-<sub>⭐ If you like what you see, feel free to drop a star on my repos!</sub>
-
-</div>
-
-<br>
-
-<!-- Dracula Waving Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:bd93f9,100:ff79c6&height=140&section=footer&reversal=false" width="100%" alt="Footer wave" />
-</div>
