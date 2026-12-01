@@ -150,8 +150,13 @@ M.L. Khanna D.A.V. Public School, New Delhi
 
 ## 📊 GitHub Analytics
 
-<!-- GitHub Streak Stats -->
-<img width="70%" src="https://streak-stats.demolab.com?user=Namanvats24&theme=dracula&hide_border=true&background=282a36&ring=ff79c6&fire=ffb86c&currStreakLabel=bd93f9&sideLabels=bd93f9&dates=6272a4" alt="GitHub Streak Stats"/>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img width="49%" src="./profile/stats.svg" alt="GitHub Stats" />
+  <img width="49%" src="./profile/top-langs.svg" alt="Top Languages" />
+</p>
 
 <br><br>
 
