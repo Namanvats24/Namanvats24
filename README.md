@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <!-- Header Banner -->
@@ -30,7 +29,7 @@
 
 📍 Bhopal, Madhya Pradesh, India
 
-- 🔭 Currently building an **AI Resume/JD Matcher with RAG Chat**
+- 🔭 Built and deployed an **AI Resume/JD Matcher with RAG Chat**
 - 🌱 Learning **NLP & Generative AI** (LangChain, HuggingFace, Vector Databases)
 - 🧠 Experienced with **ANN, RNN & LSTM** models using TensorFlow/Keras
 - 🌐 Web development background with an internship at **Findi Group**
@@ -56,7 +55,7 @@
 
 | Project | What it does | Tech Stack | Links |
 |:--|:--|:--|:--|
-| 🤖 **AI Resume/JD Matcher with RAG Chat** *(In Progress)* | Compares resumes with job descriptions, generates semantic match scores, identifies missing keywords and suggests improvements. | Python, LangChain, HuggingFace, ChromaDB, Streamlit | Coming Soon |
+| 🤖 **AI Resume/JD Matcher with RAG Chat** | Scores a resume against a job description, finds missing keywords, suggests improvements grounded in your resume, and lets you chat with it. | Python, LangChain, HuggingFace, ChromaDB, Groq, Streamlit | [Live App](https://ai-resume-jd-matcher-with-rag-chat-omlg.streamlit.app/) · [Code](https://github.com/Namanvats24/AI-Resume-JD-Matcher-with-RAG-Chat) |
 | 🏦 **Customer Churn Prediction** | ANN model predicting whether a bank customer is likely to leave, with an interactive web app. | Python, TensorFlow, Keras, Scikit-learn | [Live App](https://customer-churn-prediction-wure3pg8uyjuabwsoebxx7.streamlit.app/) · [Code](https://github.com/Namanvats24/CUSTOMER-CHURN-PREDICTION) |
 | 🎬 **IMDB Sentiment Analysis** | Sentiment analysis of IMDB movie reviews using a Simple RNN, deployed as a Streamlit app. | Python, TensorFlow, Keras, RNN | [Live App](https://imdb-movie-review-sentiment-analysis-simple-rn.streamlit.app/) · [Code](https://github.com/Namanvats24/IMDB-Movie-Review-Sentiment-Analysis-Simple-RNN-) |
 
@@ -169,13 +168,3 @@ M.L. Khanna D.A.V. Public School, New Delhi
 </a>
 
 <a href="https://github.com/Namanvats24">
-<img src="https://img.shields.io/badge/GitHub-8be9fd?style=for-the-badge&logo=github&logoColor=282a36" alt="GitHub"/>
-</a>
-
-<br><br>
-
-**Thanks for visiting my profile!**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff79c6,50:bd93f9,100:282a36&height=120&section=footer" width="100%" alt="Footer Banner"/>
-
-</div>
