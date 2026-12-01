@@ -20,11 +20,7 @@
 
 ---
 
-<div align="center">
-
-## ✨ About Me
-
-</div>
+<h2 align="center">✨ About Me</h2>
 
 <table align="center" width="100%">
 <tr>
@@ -56,19 +52,7 @@
 
 ---
 
-<div align="center">
-
-## 🚀 Featured Projects
-
-<a href="https://github.com/Namanvats24/CUSTOMER-CHURN-PREDICTION">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Namanvats24&repo=CUSTOMER-CHURN-PREDICTION&theme=dracula&hide_border=true" alt="Customer Churn Prediction"/>
-</a>
-
-<a href="https://github.com/Namanvats24/IMDB-Movie-Review-Sentiment-Analysis-Simple-RNN-">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Namanvats24&repo=IMDB-Movie-Review-Sentiment-Analysis-Simple-RNN-&theme=dracula&hide_border=true" alt="IMDB Sentiment Analysis"/>
-</a>
-
-</div>
+<h2 align="center">🚀 Featured Projects</h2>
 
 | Project | What it does | Tech Stack | Links |
 |:--|:--|:--|:--|
@@ -82,10 +66,13 @@
 
 ## 🛠️ Tech Stack
 
-<img src="https://skillicons.dev/icons?i=py,cpp,html,css,js,tensorflow,sklearn,pandas,numpy,opencv,jupyter,git,github,netlify,vscode&theme=dark&perline=8" alt="Tech Stack"/>
+<img src="https://skillicons.dev/icons?i=py,cpp,html,css,js,tensorflow,sklearn,opencv,git,github,netlify,vscode&theme=dark&perline=6" alt="Tech Stack"/>
 
 <br><br>
 
+<img src="https://img.shields.io/badge/Pandas-bd93f9?style=for-the-badge&logo=pandas&logoColor=282a36" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-8be9fd?style=for-the-badge&logo=numpy&logoColor=282a36" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Jupyter-ffb86c?style=for-the-badge&logo=jupyter&logoColor=282a36" alt="Jupyter"/>
 <img src="https://img.shields.io/badge/Keras-bd93f9?style=for-the-badge&logo=keras&logoColor=282a36" alt="Keras"/>
 <img src="https://img.shields.io/badge/LangChain-ff79c6?style=for-the-badge&logo=langchain&logoColor=282a36" alt="LangChain"/>
 <img src="https://img.shields.io/badge/HuggingFace-8be9fd?style=for-the-badge&logo=huggingface&logoColor=282a36" alt="HuggingFace"/>
@@ -102,11 +89,7 @@ Machine Learning • Deep Learning • NLP • Generative AI • RAG • Vector 
 
 ---
 
-<div align="center">
-
-## 💼 Experience & Education
-
-</div>
+<h2 align="center">💼 Experience & Education</h2>
 
 <table align="center" width="100%">
 <tr>
@@ -146,42 +129,30 @@ M.L. Khanna D.A.V. Public School, New Delhi
 
 ---
 
-<div align="center">
+<h2 align="center">📊 GitHub Analytics</h2>
 
-## 📊 GitHub Analytics
-
-
-## 📊 GitHub Stats
+<!-- Locally Generated GitHub Stats -->
 
 <p align="center">
-  <img width="49%" src="./profile/stats.svg" alt="GitHub Stats" />
-  <img width="49%" src="./profile/top-langs.svg" alt="Top Languages" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub Stats"/>
+  <img height="165" src="./profile/top-langs.svg" alt="Most Used Languages"/>
 </p>
 
-<br><br>
-
-<!-- GitHub Overall Stats -->
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Namanvats24&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
-
-<!-- Top Languages -->
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Namanvats24&layout=compact&theme=dracula&hide_border=true&langs_count=8" alt="Top Languages"/>
-
-<br><br>
+<br>
 
 <!-- Contribution Graph -->
-<img src="https://ghchart.rshah.org/bd93f9/Namanvats24" alt="GitHub Contribution Graph" width="95%"/>
 
-</div>
+<p align="center">
+  <img src="https://ghchart.rshah.org/bd93f9/Namanvats24" alt="GitHub Contribution Graph" width="95%"/>
+</p>
 
 ---
 
-<div align="center">
+<h2 align="center">🐍 Contribution Snake</h2>
 
-## 🐍 Contribution Snake
-
-<img src="https://raw.githubusercontent.com/Namanvats24/Namanvats24/output/github-snake-dark.svg" alt="Contribution Snake Animation" width="95%"/>
-
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Namanvats24/Namanvats24/output/github-snake-dark.svg" alt="Contribution Snake Animation" width="95%"/>
+</p>
 
 ---
 
