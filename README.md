@@ -3,7 +3,7 @@
 <!-- Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:bd93f9,100:ff79c6&height=200&section=header&text=Naman%20Vats&fontSize=55&fontColor=f8f8f2&animation=fadeIn&fontAlignY=38&desc=Machine%20Learning%20%7C%20NLP%20%7C%20Generative%20AI&descColor=f8f8f2&descSize=18&descAlignY=60" width="100%" alt="Naman Vats Banner"/>
 
-# Hey there, I'm Naman Vats 👋
+# Hey there, I'm Naman Vats 
 
 <a href="https://github.com/Namanvats24">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=750&lines=CS+Undergrad+%40+VIT+Bhopal+%F0%9F%8E%93;Machine+Learning+%26+Deep+Learning+%F0%9F%A7%A0;Building+RAG+Apps+with+LangChain+%26+HuggingFace+%F0%9F%A4%97;Rank%3A+Beginner.+Goal%3A+Legend.+%E2%9A%A1" alt="Typing SVG"/>
@@ -130,6 +130,14 @@ M.L. Khanna D.A.V. Public School, New Delhi
 
 <h2 align="center">📊 GitHub Analytics</h2>
 
+<!-- GitHub Streak -->
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Namanvats24&theme=dracula&hide_border=true&background=282a36&ring=ff79c6&fire=ffb86c&currStreakLabel=bd93f9&currStreakNum=f8f8f2&sideLabels=bd93f9&sideNums=f8f8f2&dates=6272a4" alt="GitHub Streak"/>
+</p>
+
+<br>
+
 <!-- Locally Generated GitHub Stats -->
 
 <p align="center">
@@ -168,3 +176,13 @@ M.L. Khanna D.A.V. Public School, New Delhi
 </a>
 
 <a href="https://github.com/Namanvats24">
+<img src="https://img.shields.io/badge/GitHub-8be9fd?style=for-the-badge&logo=github&logoColor=282a36" alt="GitHub"/>
+</a>
+
+<br><br>
+
+**Thanks for visiting my profile!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff79c6,50:bd93f9,100:282a36&height=120&section=footer" width="100%" alt="Footer Banner"/>
+
+</div>
