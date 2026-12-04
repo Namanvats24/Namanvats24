@@ -1,10 +1,9 @@
-
 <div align="center">
 
 <!-- Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:bd93f9,100:ff79c6&height=200&section=header&text=Naman%20Vats&fontSize=55&fontColor=f8f8f2&animation=fadeIn&fontAlignY=38&desc=Machine%20Learning%20%7C%20NLP%20%7C%20Generative%20AI&descColor=f8f8f2&descSize=18&descAlignY=60" width="100%" alt="Naman Vats Banner"/>
 
-# Hey there, I'm Naman Vats 
+# Hey there, I'm Naman Vats 👋
 
 <a href="https://github.com/Namanvats24">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=750&lines=CS+Undergrad+%40+VIT+Bhopal+%F0%9F%8E%93;Machine+Learning+%26+Deep+Learning+%F0%9F%A7%A0;Building+RAG+Apps+with+LangChain+%26+HuggingFace+%F0%9F%A4%97;Rank%3A+Beginner.+Goal%3A+Legend.+%E2%9A%A1" alt="Typing SVG"/>
@@ -59,6 +58,7 @@
 | 🤖 **AI Resume/JD Matcher with RAG Chat** | Scores a resume against a job description, finds missing keywords, suggests improvements grounded in your resume, and lets you chat with it. | Python, LangChain, HuggingFace, ChromaDB, Groq, Streamlit | [Live App](https://ai-resume-jd-matcher-with-rag-chat-omlg.streamlit.app/) · [Code](https://github.com/Namanvats24/AI-Resume-JD-Matcher-with-RAG-Chat) |
 | 🏦 **Customer Churn Prediction** | ANN model predicting whether a bank customer is likely to leave, with an interactive web app. | Python, TensorFlow, Keras, Scikit-learn | [Live App](https://customer-churn-prediction-wure3pg8uyjuabwsoebxx7.streamlit.app/) · [Code](https://github.com/Namanvats24/CUSTOMER-CHURN-PREDICTION) |
 | 🎬 **IMDB Sentiment Analysis** | Sentiment analysis of IMDB movie reviews using a Simple RNN, deployed as a Streamlit app. | Python, TensorFlow, Keras, RNN | [Live App](https://imdb-movie-review-sentiment-analysis-simple-rn.streamlit.app/) · [Code](https://github.com/Namanvats24/IMDB-Movie-Review-Sentiment-Analysis-Simple-RNN-) |
+| 🌐 **AI Engineer Portfolio** | Personal portfolio with a 3D hero, an AI assistant that answers questions about my work, and a live gallery of my GitHub repositories. | React, Tailwind CSS, Three.js, FastAPI, LangChain, Groq | [Live Site](https://naman-vats-portfolio.vercel.app/) · [Code](https://github.com/Namanvats24/AI-Engineer-Portfolio) |
 
 ---
 
@@ -167,6 +167,10 @@ M.L. Khanna D.A.V. Public School, New Delhi
 <div align="center">
 
 ## 💌 Let's Connect
+
+<a href="https://naman-vats-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-ffb86c?style=for-the-badge&logo=vercel&logoColor=282a36" alt="Portfolio"/>
+</a>
 
 <a href="https://www.linkedin.com/in/naman-vats-191954340">
 <img src="https://img.shields.io/badge/LinkedIn-bd93f9?style=for-the-badge&logo=linkedin&logoColor=282a36" alt="LinkedIn"/>
